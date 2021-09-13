@@ -5,7 +5,7 @@
 
 ![](https://github.com/NAF-FLY/vadim.github.io/blob/main/lab1/01_A0.png?raw=true)
 
-Предложение после: Автомойщик моет автомобиль с помощью моющих средств
+Предложение после: Автомойщик моет автомобиль используя автошампунь
 # Диаграмма классов:
 ![](http://www.plantuml.com/plantuml/png/POz1IWCn58RNpIaUNIde5QJM2xXp7P9WGzE9l4nn8OBEJbh4dHl1AzHYqOuoNk5_D_BfW2WkVW8V__Sd6PNQSZsV9LEciJgpR6VaaYs5BinWRDtqbFEyyaSvPQQJIQo36Hmov_EUZ9DMj9ZP1_wDBas_CiGTrjAWmxjcApTuHJiaM-XORo0ye9FRRxeXkPOhRF2iPuCrLWQFNvuif94bxVnPUbBZJPPxX7kiq6fUTcd_WF3neoom9UN_77tR9Ff0Bh9BmOn2vVN_dm00)
 # Диаграмма прецедентов:
