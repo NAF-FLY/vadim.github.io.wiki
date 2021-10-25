@@ -30,7 +30,7 @@
 ### Usecase diagram
 [Текст](https://github.com/NAF-FLY/vadim.github.io/blob/main/lab2/Usecase%20Diagram) и [рисунок](https://github.com/NAF-FLY/vadim.github.io/blob/main/lab2/fP71IiD048RFtQSOSj93mGSGQUevc9ld9LdRq7HNPZVqO0LRnPFGgrVn1OeW1ZNr5MRUoAcncdiFGuOl_tpix0vyq1YgQQdyfB2N6lKKT1OSmfNg3NKs6Q6hR7xgIa7duo8OrOiHtQmbmr8Y4dIO6-oYwuwlyYRJtknjBCr5WE00Yz4uG5wWoKBXh6hFcnw1zX2b1hspqIzCMaYFrF0TRVY6F.png) диаграммы прецедентов
 ![](https://github.com/NAF-FLY/vadim.github.io/blob/main/lab2/fP71IiD048RFtQSOSj93mGSGQUevc9ld9LdRq7HNPZVqO0LRnPFGgrVn1OeW1ZNr5MRUoAcncdiFGuOl_tpix0vyq1YgQQdyfB2N6lKKT1OSmfNg3NKs6Q6hR7xgIa7duo8OrOiHtQmbmr8Y4dIO6-oYwuwlyYRJtknjBCr5WE00Yz4uG5wWoKBXh6hFcnw1zX2b1hspqIzCMaYFrF0TRVY6F.png?raw=true)
-## Лабораторная работа №2
+## Лабораторная работа №3
 ### DFD-диаграмма (блок:Управлять):]
 ![](https://github.com/NAF-FLY/vadim.github.io/blob/main/lab2/03_A1.png?raw=true)
 
